@@ -87,7 +87,7 @@ class HomePage extends StatelessWidget {
       ),
     );
   }
-
+//estrutura appbar
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -233,7 +233,7 @@ class HomePage extends StatelessWidget {
             ),
 
             const SizedBox(height: 10),
-
+//produtos
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Column(
@@ -257,7 +257,7 @@ class HomePage extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 30),
-
+//final da pagina
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(20),
